@@ -79,6 +79,7 @@ export default function RegisterForm() {
                 email,
                 password,
                 role: accountType,
+                isActive: true,
             };
 
             const response = await register(userData);
