@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 150" role="img" aria-labelledby="title">
+  <title id="title">Three diagonal bars</title>
+  <g stroke="none" stroke-linejoin="round">
+    <!-- Short upper-left bar -->
+    <path d="M22 78 L51 29 Q53 26 57 26 H82 Q86 26 83 30 L54 79 Q52 82 48 82 H25 Q20 82 22 78Z"
+          fill="#2698E8"/>
+    <!-- Long central bar -->
+    <path d="M53 111 L101 30 Q103 26 107 26 H132 Q136 26 133 30 L85 111 Q83 115 79 115 H56 Q50 115 53 111Z"
+          fill="#1647D8"/>
+    <!-- Short lower-right bar -->
+    <path d="M104 111 L133 62 Q135 59 139 59 H164 Q168 59 165 63 L136 112 Q134 115 130 115 H107 Q102 115 104 111Z"
+          fill="#58B5F3"/>
+  </g>
+</svg>

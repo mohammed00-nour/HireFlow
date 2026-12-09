@@ -1,0 +1,66 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Almarai", sans-serif;
+
+  /* Brand */
+  --color-primary: #2563EB;
+  --color-primary-hover: #1D4ED8;
+
+  /* Light Theme */
+  --color-background: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-surface-secondary: #F1F5F9;
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #64748B;
+  --color-border: #E2E8F0;
+
+  /* Radius */
+  --radius-card: 1rem;
+  --radius-button: 0.75rem;
+
+  /* Shadows */
+  --shadow-card: 0 4px 20px rgb(15 23 42 / 5%);
+  --shadow-floating: 0 8px 30px rgb(15 23 42 / 12%);
+}
+
+/* Dark Theme */
+.dark {
+  --color-primary: #3B82F6;
+  --color-primary-hover: #60A5FA;
+
+  --color-background: #0B1220;
+  --color-surface: #111C2E;
+  --color-surface-secondary: #1E293B;
+  --color-text-primary: #F1F5F9;
+  --color-text-secondary: #94A3B8;
+  --color-border: #263449;
+
+  --shadow-card: 0 4px 20px rgb(0 0 0 / 20%);
+  --shadow-floating: 0 8px 30px rgb(0 0 0 / 35%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--color-background);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
